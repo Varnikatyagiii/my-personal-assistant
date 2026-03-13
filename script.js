@@ -1,4 +1,4 @@
-const API_KEY = "AIzaSyCjt0e71DIrDTXfi46yoF2J-muPivH8UDo"
+const API_KEY = "your api"
 
 async function sendMessage() {
 
@@ -10,7 +10,7 @@ chatbox.innerHTML += "<p><b>You:</b> " + input + "</p>";
 try{
 
 let response = await fetch(
-"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=" + AIzaSyCjt0e71DIrDTXfi46yoF2J-muPivH8UDo,
+"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=" + your api,
 {
 method: "POST",
 headers: {
@@ -35,6 +35,7 @@ chatbox.innerHTML += "<p><b>AI:</b> " + aiReply + "</p>";
     chatbox.innerHTML += "<p>Error occurred</p>";
     console.log(error);
 }
+
 
 
 }
